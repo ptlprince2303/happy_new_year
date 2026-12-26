@@ -1,0 +1,54 @@
+.font-romantic {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-sans);
+}
+
+.text-shimmer {
+  background: linear-gradient(
+    110deg,
+    #F4C2C2 0%,
+    #FFF3E0 25%,
+    #FFD700 50%,
+    #F4C2C2 75%,
+    #FFF3E0 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerFlow 5s linear infinite;
+}
+
+.eyebrow-label {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255, 215, 0, 0.85);
+}
+
+.hero-title {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 5vw, 3.15rem);
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+.hero-subtitle {
+  margin: 0.65rem auto 0;
+  max-width: 32rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--slate-soft);
+}
+
+@media (min-width: 640px) {
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}

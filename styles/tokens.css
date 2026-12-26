@@ -1,0 +1,17 @@
+:root {
+  --bg-deep: #090A0F;
+  --bg-mid: #111726;
+  --bg-velvet: #1B2735;
+  --rose-gold: #F4C2C2;
+  --champagne: #FFD700;
+  --ivory: #FFF8EE;
+  --slate-soft: #CBD5E1;
+  --slate-muted: #94A3B8;
+  --glass-bg: rgba(255, 255, 255, 0.10);
+  --glass-bg-soft: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.20);
+  --rose-border: rgba(244, 194, 194, 0.40);
+  --gold-border: rgba(255, 215, 0, 0.55);
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}

@@ -1,0 +1,78 @@
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 36rem;
+  margin: 1.8rem auto 0;
+}
+
+.countdown-tile {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem 0.4rem;
+  border-radius: 1rem;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    0 0 22px rgba(244, 194, 194, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.countdown-tile.is-midnight {
+  border-color: rgba(255, 215, 0, 0.55);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    0 0 28px rgba(255, 215, 0, 0.25);
+}
+
+.countdown-topline {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.65), transparent);
+}
+
+.countdown-value {
+  font-family: var(--font-serif);
+  font-size: 1.95rem;
+  font-weight: 700;
+  color: var(--ivory);
+  text-shadow: 0 0 14px rgba(255, 215, 0, 0.35);
+}
+
+.countdown-label {
+  margin-top: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(244, 194, 194, 0.9);
+}
+
+.countdown-quote {
+  margin: 2rem auto 0;
+  max-width: 28rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.04rem;
+  line-height: 1.6;
+  color: rgba(244, 194, 194, 0.92);
+}
+
+@media (min-width: 640px) {
+  .countdown-grid {
+    gap: 1rem;
+  }
+  .countdown-tile {
+    padding: 1.25rem 1rem;
+  }
+  .countdown-value {
+    font-size: 3rem;
+  }
+  .countdown-label {
+    font-size: 0.74rem;
+  }
+}
